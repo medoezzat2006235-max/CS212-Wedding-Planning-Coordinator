@@ -1,0 +1,19 @@
+Course: CS212 - Data Structures
+Project Title: Wedding Planning Coordinator
+Project Number: 91
+Registered Practical Section: [Section]
+Team Number: [N]
+Student Name: [Full name 3]
+Student University ID: [University ID]
+Team Members:
+  - [Full name 1] - [University ID] (Team Leader)
+  - [Full name 2] - [University ID]
+  - [Full name 3] - [University ID]
+  - [Full name 4] - [University ID]
+  - [Full name 5] - [University ID]
+Assigned Responsibility: Linked list of task and vendor records
+Relevant Files: tasks.h
+Relevant Functions: insertNode, deleteNode, searchNode, countTasksOf, findService, printTask, displayList, displayTasksOf, freeList
+Assigned Testing: test2_tasks
+Confirmed Actual Contribution: [To be confirmed by the student]
+Project URL: https://github.com/medoezzat2006235-max/CS212-Wedding-Planning-Coordinator

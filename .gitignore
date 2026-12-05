@@ -1,0 +1,9 @@
+.vs/
+out/
+build/
+*.vcxproj.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+.vscode/

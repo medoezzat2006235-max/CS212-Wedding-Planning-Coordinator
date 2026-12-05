@@ -1,0 +1,1208 @@
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Sample data loaded: 7 bookings, 6 tasks, 2 vendors waiting.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Vendor Bloom confirmed for task 4 (Flowers, booking 70).
+Still waiting: 1
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Vendor Beats confirmed for task 5 (Music, booking 50).
+Still waiting: 0
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: Task 3 cancelled.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 3 added. Waiting for vendor confirmation (queue 1 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Undo refused: task ID 3 is used again by a new task.
+The change was removed from history.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: Task 1 cancelled.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 20 added. Waiting for vendor confirmation (queue 2 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 21 added. Waiting for vendor confirmation (queue 3 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Undo refused: booking 50 already has 4 tasks.
+The change was removed from history.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Vendor New confirmed for task 3 (Catering, booking 30).
+Still waiting: 2
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Vendor Sugar confirmed for task 20 (Cake, booking 50).
+Still waiting: 1
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Vendor Bloom confirmed for task 21 (Flowers, booking 50).
+Still waiting: 0
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: Task 2 cancelled.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: Task 6 cancelled.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 23 added. Waiting for vendor confirmation (queue 1 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Undo refused: booking 30 already has a Music task.
+The change was removed from history.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 24 added. Waiting for vendor confirmation (queue 2 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 25 added. Waiting for vendor confirmation (queue 3 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 26 added. Waiting for vendor confirmation (queue 4 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 27 added. Waiting for vendor confirmation (queue 5 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: All tasks (in the order they were added):
+  Task 4 | Booking 70 | Flowers | Vendor: Bloom | Confirmed
+  Task 5 | Booking 50 | Music | Vendor: Beats | Confirmed
+  Task 3 | Booking 30 | Catering | Vendor: New | Confirmed
+  Task 20 | Booking 50 | Cake | Vendor: Sugar | Confirmed
+  Task 21 | Booking 50 | Flowers | Vendor: Bloom | Confirmed
+  Task 23 | Booking 30 | Music | Vendor: Tune | Pending
+  Task 24 | Booking 20 | Hall | Vendor: Opal | Pending
+  Task 25 | Booking 20 | Cake | Vendor: Ruby | Pending
+  Task 26 | Booking 40 | Music | Vendor: Jade | Pending
+  Task 27 | Booking 40 | Cake | Vendor: Onyx | Pending
+Tasks: 10 / 10
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Undo refused: the task list is full.
+The change was removed from history.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Vendor Tune confirmed for task 23 (Music, booking 30).
+Still waiting: 4
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: Task 20 cancelled.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: Task 21 cancelled.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Vendor name (one word): Service (one word, e.g. Catering): Task 28 added. Waiting for vendor confirmation (queue 5 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Undo refused: the confirmation queue is full.
+The change was removed from history.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: Task 5 cancelled.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Change history (newest first):
+  1. Cancel of task 5 (booking 50, Music, vendor Beats)
+  2. Cancel of task 20 (booking 50, Cake, vendor Sugar)
+Size: 2 / 5
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Booking 50 deleted.
+2 old change record(s) of this booking were removed from history.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: History is empty.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID (1-99999): Couple name (one word): Wedding day number (1-365): Guests count (1-2000): Booking 50 added.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: History is empty. Nothing to undo.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: New vendor name (one word): Task 4: vendor changed from Bloom to Petal.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Task ID: 1 older change record(s) of task 4 were removed from history.
+Task 4 cancelled.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Change history (newest first):
+  1. Cancel of task 4 (booking 70, Flowers, vendor Petal)
+Size: 1 / 5
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: 
+Exiting program. Goodbye!

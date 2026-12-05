@@ -1,0 +1,195 @@
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Invalid input. Enter a whole number: Invalid input. Enter a whole number: Invalid input. Enter a whole number: Invalid input. Enter a whole number: Invalid input. Enter a whole number: Invalid input. Enter a whole number: Invalid input. Enter a whole number: Invalid input. Enter a whole number: Out of range. Enter a number from 0 to 21: Summary:
+  Bookings (BST):         0 (height 0)
+  Tasks (Linked List):    0 / 10 (0 confirmed, 0 pending)
+  Waiting (Queue):        0 / 5
+  Change history (Stack): 0 / 5
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID (1-99999): Couple name (one word): Enter one word only. Try again: Letters only. Try again: Empty input. Try again: Too long (max 20 letters). Try again: Wedding day number (1-365): Out of range. Enter a number from 1 to 365: Out of range. Enter a number from 1 to 365: Guests count (1-2000): Out of range. Enter a number from 1 to 2000: Invalid input. Enter a whole number: Booking 7 added.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Found:
+  Booking 7: Sami | Day 365 | Guests: 100
+  No tasks for this booking.
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: Booking ID: Task ID (1-99999): Out of range. Enter a number from 1 to 99999: Vendor name (one word): Service (one word, e.g. Catering): Enter one word only. Try again: Task 1 added. Waiting for vendor confirmation (queue 1 / 5).
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: All tasks (in the order they were added):
+  Task 1 | Booking 7 | Dj | Vendor: Nile | Pending
+Tasks: 1 / 10
+
+===== Wedding Planning Coordinator =====
+--- Bookings (BST) ---
+ 1. Add booking
+ 2. Update booking
+ 3. Delete booking
+ 4. Search booking by ID
+ 5. Show all bookings (traversals)
+--- Tasks and Vendors (Linked List) ---
+ 6. Add task
+ 7. Search task by ID
+ 8. Show all tasks
+ 9. Show tasks of a booking
+--- Vendor Confirmations (Queue) ---
+10. Confirm next vendor
+11. Show next to confirm
+12. Show confirmation queue
+--- Change Requests (Stack) ---
+13. Change vendor of a task
+14. Cancel a task
+15. Undo last change
+16. Show last change
+17. Show change history
+--- Sort and Search ---
+18. Sort tasks by service
+19. Search tasks by service
+--- Other ---
+20. Summary
+21. Load sample data
+ 0. Exit
+Enter your choice: 
+Exiting program. Goodbye!

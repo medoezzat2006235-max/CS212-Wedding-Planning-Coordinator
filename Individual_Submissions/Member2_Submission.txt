@@ -1,0 +1,19 @@
+Course: CS212 - Data Structures
+Project Title: Wedding Planning Coordinator
+Project Number: 91
+Registered Practical Section: [Section]
+Team Number: [N]
+Student Name: [Full name 2]
+Student University ID: [University ID]
+Team Members:
+  - [Full name 1] - [University ID] (Team Leader)
+  - [Full name 2] - [University ID]
+  - [Full name 3] - [University ID]
+  - [Full name 4] - [University ID]
+  - [Full name 5] - [University ID]
+Assigned Responsibility: Binary Search Tree of bookings
+Relevant Files: bookings.h
+Relevant Functions: createBooking, insertBooking, searchBooking, findMin, deleteBooking, inorder, preorder, postorder, showBookings, countBookings, height, freeTree
+Assigned Testing: test1_bookings
+Confirmed Actual Contribution: [To be confirmed by the student]
+Project URL: https://github.com/medoezzat2006235-max/CS212-Wedding-Planning-Coordinator
