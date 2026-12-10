@@ -1,0 +1,14 @@
+Course Name: CS212 - Data Structures
+Project Title: Wedding Planning Coordinator
+Student Full Name: Ali Abdelrahim Adel Abdelaal
+Student University ID: 200065415
+Registered Practical Section: CRN 7238
+Team Number: 91
+Team Members:
+  - Mohamed Ezzat Said - 200067879 (Team Leader)
+  - Ali Abdelrahim Adel Abdelaal - 200065415
+  - Abdelazeem Mohamed Abdelazeem Heweit - 200079168
+  - Mohamed Alaa Ibrahim AbdElHadi - 200079919
+  - Yassin Ahmed Fahmy - 200067912
+My Responsibility: BST of bookings (bookings.h)
+Project URL: https://github.com/medoezzat2006235-max/CS212-Wedding-Planning-Coordinator

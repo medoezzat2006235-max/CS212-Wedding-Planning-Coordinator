@@ -1,6 +1,6 @@
 # Wedding Planning Coordinator
 
-CS212 - Data Structures, Final Project - Project Idea 91 - Team [N]
+CS212 - Data Structures, Final Project - Project Idea 91 - Team 91
 Misr University for Science and Technology (MUST), College of Information Technology
 
 A console program for the wedding planner at the office desk. It keeps bookings, tasks with their vendors, vendor confirmations and change requests in four data structures and connects them with rules.
@@ -17,13 +17,17 @@ A console program for the wedding planner at the office desk. It keeps bookings,
 
 ## Team
 
-| Name | University ID | Section | Responsibility |
-|---|---|---|---|
-| [Full name 1] (Team Leader) | [ID] | [Section] | Menu, integration (`main.cpp`), sorting and searching (`sortsearch.h`) |
-| [Full name 2] | [ID] | [Section] | BST (`bookings.h`) |
-| [Full name 3] | [ID] | [Section] | Linked list (`tasks.h`) |
-| [Full name 4] | [ID] | [Section] | Circular queue (`confirmations.h`) |
-| [Full name 5] | [ID] | [Section] | Stack (`changes.h`) |
+Practical section: CRN 7238
+
+| Name | University ID | Responsibility |
+|---|---|---|
+| Mohamed Ezzat Said (Team Leader) | 200067879 | Testing (`Tests/`, screenshots) |
+| Ali Abdelrahim Adel Abdelaal | 200065415 | BST (`bookings.h`) |
+| Abdelazeem Mohamed Abdelazeem Heweit | 200079168 | Linked list (`tasks.h`) |
+| Mohamed Alaa Ibrahim AbdElHadi | 200079919 | Circular queue (`confirmations.h`) |
+| Yassin Ahmed Fahmy | 200067912 | Stack (`changes.h`) |
+
+The menu and integration (`main.cpp`) and sorting and searching (`sortsearch.h`) were written by the whole team.
 
 ## Folder
 
@@ -31,7 +35,7 @@ A console program for the wedding planner at the office desk. It keeps bookings,
 Source_Code/              bookings.h, tasks.h, confirmations.h, changes.h, sortsearch.h, main.cpp
 Tests/                    testN_<topic>_input.txt, testN_<topic>_output.txt, test_cases.md, screenshot_inputs/
 Screenshots/              01-07 program screenshots, parts/ (the single crops), code/ (code images)
-Report/                   WeddingPlanning_TeamNN_Report.docx
+Report/                   WeddingPlanning_Team91_Report.docx and .pdf
 Individual_Submissions/   one .txt per student
 WeddingPlanning.sln / .vcxproj / .vcxproj.filters
 ```
